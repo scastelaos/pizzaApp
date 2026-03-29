@@ -1,0 +1,74 @@
+<html>
+<body>
+Hallo! Willkommen bei Pizza Bonita <br><br>
+<!--Benutzerhinweise-->
+Bitte tragen Sie Ihre Bestellung ein <br><br>
+<!-- Verbindung mit php datei -->
+<form action = "ud08_Stefany.php" method = "post">
+
+Du kannst usere Menu hier unter sehen: <br><br>
+
+
+<table border> 	<!-- Tabelle für Pizzasorten -->
+				<!-- Das Attribut "border", um einen dekorativen Rahmen anzuzeigen -->
+<tr> 					<!-- Das <tr>-Tag ist dafür verantwortlich, eine Tabellenzeile zu erstellen -->
+<td> Sabores </td> 		<!-- Das <td>-Tag ist dafür verantwortlich, eine Tabellenspalte zu erstellen -->
+<td> Price  </td>
+</tr>
+<tr> 
+<td> Margherita </td>
+<td> 20,00  </td>
+</tr>
+<tr> 
+<td> Salami </td>
+<td> 30,00  </td>
+</tr>
+<tr> 
+<td> Hawaii </td>
+<td> 20,00  </td>
+</tr>
+<tr> 
+<td> Vegetarisch </td>
+<td> 20,00  </td>
+</tr>
+<tr> 
+<td> Tuna </td>
+<td> 30,00  </td>
+</tr>
+</table><p>
+
+
+<!-- Auswahlmenü für Pizza -->
+Select Ihre Pizza: <br>
+<select name="pizza"> <!-- Hier muss das Attribut "name" stehen, damit es im PHP erkannt wird -->
+<option value="Margherita"> Margherita </option> <!-- Ich musste das Attribut "value" einfügen, damit der Browser weiß, welche Option ausgewählt wurde -->
+<option value="Salami"> Salami</option>
+<option value="Hawaii"> Hawaii</option>
+<option value="Vegetarisch"> Vegetarisch</option>
+<option value="Tuna"> Tuna</option>
+</select><p>
+
+<!-- Auswahlmenü für Extras -->
+Select Extras:<br> 
+<!-- Um ein Array für die Extras zu erstellen -->
+<input type="checkbox" name="extras[]" value="Olive"> extra Olive (2,00) <br> 
+<input type="checkbox" name="extras[]" value="Tomate"> extra Tomate (2,00) <br>
+<input type="checkbox" name="extras[]" value="Kase"> extra Kase (3,00) <br>
+<input type="checkbox" name="extras[]" value="Ananas"> extra Ananas (5,00) <br>
+
+
+	<!-- Tag <input> in das der Benutzer seine Informationen eingeben kann-->
+<br>Delivery Infos: <br>
+
+Anrede:  
+<input type = "radio" name="anrede" value="Herr" > Herr </input>  <!-- radio buttons für anrede zu erstellen-->
+<input type = "radio" name="anrede" value="Frau" > Frau </input><p>
+    
+Vorname:<input name = "fname"><p>
+Kontakt: <input name = "contact"><p>
+Adresse: <input name = "address"><p>
+<input type = "submit">
+<input type = "reset">
+</form>
+</body>
+</html>
